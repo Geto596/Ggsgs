@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#262c22" />
+      <stop offset="65%" stop-color="#151713" />
+      <stop offset="100%" stop-color="#0b0d0b" />
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="55%" stop-color="#d97706" />
+      <stop offset="100%" stop-color="#b91c1c" />
+    </linearGradient>
+    <linearGradient id="steel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e7e5e4" />
+      <stop offset="100%" stop-color="#a8a29e" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)" />
+  <circle cx="256" cy="256" r="186" fill="none" stroke="url(#accent)" stroke-width="14" stroke-opacity="0.88" />
+  <circle cx="256" cy="256" r="154" fill="none" stroke="#f59e0b" stroke-width="3" stroke-opacity="0.32" stroke-dasharray="14 10" />
+  <!-- Crosshair ticks -->
+  <rect x="249" y="42" width="14" height="44" rx="7" fill="#f59e0b" />
+  <rect x="249" y="426" width="14" height="44" rx="7" fill="#f59e0b" />
+  <rect x="42" y="249" width="44" height="14" rx="7" fill="#f59e0b" />
+  <rect x="426" y="249" width="44" height="14" rx="7" fill="#f59e0b" />
+  <!-- Survival Shield & Flame / Biohazard Survivor Crest -->
+  <path d="M256 118 L352 158 V246 C352 316 308 368 256 396 C204 368 160 316 160 246 V158 Z" fill="#1c1917" stroke="url(#accent)" stroke-width="10" stroke-linejoin="round" />
+  <!-- Stylized Survival House/Bunker Roof + Flame -->
+  <path d="M196 244 L256 188 L316 244" fill="none" stroke="url(#steel)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M214 244 V314 H298 V244" fill="none" stroke="url(#steel)" stroke-width="12" stroke-linejoin="round" />
+  <rect x="242" y="268" width="28" height="46" rx="4" fill="#d97706" />
+  <circle cx="256" cy="158" r="10" fill="#ef4444" />
+</svg>

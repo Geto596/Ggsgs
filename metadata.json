@@ -1,0 +1,6 @@
+{
+  "name": "آخر الناجين",
+  "description": "لعبة نجاة وبقاء في عالم مفتوح: فتش المباني، قد سيارات متعددة، ابنِ مقرك الحصين، أسس عصابة أو انضم للجيش.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
